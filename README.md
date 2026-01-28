@@ -9,12 +9,6 @@
 
 ---
 
-## 🚀 About Me
-Full Stack Developer with **9 months of professional experience** building scalable web applications using **React, Node.js, Express, and MongoDB**.  
-Experienced in **REST APIs, authentication (JWT/OAuth), real-time apps, and deployment**.
-
----
-
 ## 🛠 Tech Stack
 
 **Frontend:** React, Next.js, Tailwind CSS, Redux Toolkit, Zustand, React Query  
@@ -36,14 +30,6 @@ Experienced in **REST APIs, authentication (JWT/OAuth), real-time apps, and depl
 *Genxel Technology Pvt. Ltd. | May 2023 – Jun 2023*  
 - Built e-commerce application with React & Node.js  
 - Developed and tested REST APIs using Postman  
-
----
-
-## 📌 Projects
-- 🔐 **Safe Vault** – End-to-end encrypted messaging system  
-- 📊 **Project Management System** – Jira-style workflows with real-time collaboration  
-- 🖼 **Image to Sketch Converter** – Image processing with API integration  
-- 📝 **Blog Platform** – MERN-based CRUD application  
 
 ---
 
